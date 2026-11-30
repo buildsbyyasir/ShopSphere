@@ -2,7 +2,7 @@
 
 An e-commerce operations workspace for stores, product catalogs, inventory, customers, orders, coupons, and fulfillment.
 
-**Status:** Functional portfolio MVP scaffold with tenant-scoped records, account registration/login, configurable workflow transitions, related records, activity history, dashboard metrics, and responsive web UI. It is not represented as a hardened enterprise production service.
+**Status:** Functional MVP with tenant-scoped records, account registration/login, configurable workflow transitions, related records, activity history, dashboard metrics, and responsive web UI. It is not represented as a hardened enterprise production service.
 
 ## Product scope
 
